@@ -1,4 +1,3 @@
-```python
 class Solution(object):
     def numberOfMatches(self, n):
         total = 0
