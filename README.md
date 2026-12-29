@@ -77,6 +77,14 @@ Solved a tournament-based problem by calculating the total number of matches pla
 **Key takeaway:** Understanding loops, conditional statements, integer division and mathematical problem-solving.
 
 ---
+### Day 09 — The Palindrome Challenge
+**LeetCode #9 — Palindrome Number**
+
+Explored how to determine whether an integer reads the same forward and backward. Practised reversing numbers and comparing the reversed value with the original number to identify a palindrome.
+
+**Key takeaway:** Understanding number reversal, modulo (%), floor division (//) and conditional statements.
+
+---
 
 ## 🚀 The Journey Continues
 
