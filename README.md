@@ -1,4 +1,4 @@
-#  My 100 Days of Python & DSA 🐍
+#  My 100 Days of Python & DSA 
 
 A daily coding journey focused on developing programming skills, strengthening logical thinking and exploring problem-solving techniques.
 
@@ -85,11 +85,19 @@ Explored how to determine whether an integer reads the same forward and backward
 **Key takeaway:** Understanding number reversal, modulo (%), floor division (//) and conditional statements.
 
 ---
+### Day 10 — The Power of Two Challenge
+**LeetCode #231 — Power of Two**
 
-## 🚀 The Journey Continues
+Worked on determining whether a given integer can be expressed as a power of two. Explored mathematical patterns and logical conditions to identify numbers such as 1, 2, 4, 8, 16 and 32.
 
-**9 Days Completed | 91 Days to Go**
+**Key takeaway:** Understanding bitwise operations, mathematical properties and logical problem-solving.
+
+---
+
+##  The Journey Continues
+
+**10 Days Completed | 90 Days to Go**
 
 Every problem solved adds a new skill, every mistake brings a new lesson, and every day takes me one step closer to becoming a better programmer.
 
-*Learning consistently. Coding patiently. Growing continuously.* 💻
+*Learning consistently. Coding patiently. Growing continuously.* 
