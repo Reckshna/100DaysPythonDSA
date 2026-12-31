@@ -93,10 +93,17 @@ Worked on determining whether a given integer can be expressed as a power of two
 **Key takeaway:** Understanding bitwise operations, mathematical properties and logical problem-solving.
 
 ---
+### Day 12 — Adding One to the Number
+**LeetCode #66 — Plus One**
 
+Solved an array-based problem by incrementing a number represented as an array of digits. Explored how to handle digit-by-digit addition, including cases where carrying occurs (for example, 199 + 1).
+
+**Key takeaway:** Understanding arrays, indexing, carry handling and arithmetic operations.
+
+---
 ##  The Journey Continues
 
-**10 Days Completed | 90 Days to Go**
+**11 Days Completed | 89 Days to Go**
 
 Every problem solved adds a new skill, every mistake brings a new lesson, and every day takes me one step closer to becoming a better programmer.
 
