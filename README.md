@@ -93,12 +93,12 @@ Worked on determining whether a given integer can be expressed as a power of two
 **Key takeaway:** Understanding bitwise operations, mathematical properties and logical problem-solving.
 
 ---
-### Day 12 — Adding One to the Number
-**LeetCode #66 — Plus One**
+### Day 11 — Finding the Square Root
+**LeetCode #69 — Sqrt(x)**
 
-Solved an array-based problem by incrementing a number represented as an array of digits. Explored how to handle digit-by-digit addition, including cases where carrying occurs (for example, 199 + 1).
+Solved a mathematical problem by finding the integer square root of a given non-negative integer. Explored how to calculate the square root without using built-in exponentiation functions and how to return the integer part of the result.
 
-**Key takeaway:** Understanding arrays, indexing, carry handling and arithmetic operations.
+**Key takeaway:** Understanding mathematical operations, integer division, binary search and problem-solving logic.
 
 ---
 ##  The Journey Continues
