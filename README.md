@@ -109,9 +109,17 @@ Solved an array-based problem by incrementing a number represented as an array o
 **Key takeaway:** Understanding arrays, indexing, carry handling and arithmetic operations.
 
 ---
+### Day 13 — Building a Running Sum
+**LeetCode #1480 — Running Sum of 1D Array**
+
+Solved an array-based problem by calculating the cumulative sum of elements at each position. Practised traversing an array and updating the sum using previously processed elements.
+
+**Key takeaway:** Understanding arrays, iteration, cumulative addition and list manipulation.
+
+---
 ##  The Journey Continues
 
-**12 Days Completed | 88 Days to Go**
+**13 Days Completed | 87 Days to Go**
 
 Every problem solved adds a new skill, every mistake brings a new lesson, and every day takes me one step closer to becoming a better programmer.
 
